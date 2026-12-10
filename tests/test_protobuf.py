@@ -9,7 +9,6 @@ from pygtfsrealtime.realtime.fsm import VehicleFSM, VehicleState
 from pygtfsrealtime.realtime.ingest import VehicleReport
 
 NOW = datetime(2026, 1, 1, tzinfo=UTC)
-T0 = datetime(2026, 1, 1, 12, 0, 0)
 
 
 @dataclass
